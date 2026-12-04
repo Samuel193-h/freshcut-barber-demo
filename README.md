@@ -1,3 +1,6 @@
+<img width="935" height="476" alt="image" src="https://github.com/user-attachments/assets/7e9d98da-78a2-4103-a564-5e7f2c0afbeb" />
+
+
 # FreshCut Barber Studio 💈
 
 A responsive business website demo designed for a modern barber shop. The website presents the barber shop's services, business information and contact options in a clean, user-friendly layout.
